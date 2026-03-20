@@ -28,7 +28,7 @@
   "homepage": "https://github.com/rahil234/MMM-Assistant.git#readme",
   "dependencies": {
     "@langchain/langgraph": "^1.1.0",
-    "better-sqlite3": "^12.6.2",
+    "better-sqlite3": "^12.8.0",
     "ollama": "^0.6.3"
   },
   "devDependencies": {
